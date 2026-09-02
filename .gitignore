@@ -1,6 +1,4 @@
-*.gem
-.bundle
-.sass-cache
-_site
-Gemfile.lock
-*.code-workspace
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock

@@ -1,0 +1,5 @@
+<article class="pub">
+  <h3><a href="{{ (index .links 0).url }}">{{ .title }}</a></h3>
+  <div class="authors">{{ partial "authors.html" . }}</div>
+  <div class="meta"><span class="venue">{{ .venue }}</span>{{ with .extra }} · {{ . }}{{ end }} · {{ range $i, $l := .links }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end }}</div>
+</article>

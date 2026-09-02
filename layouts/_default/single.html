@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article class="post">
+  <a class="back" href="{{ .CurrentSection.RelPermalink }}">← {{ .CurrentSection.Title }}</a>
+  <h1>{{ .Title }}</h1>
+  <div class="pmeta">{{ .Date.Format "2 January 2006" }} · {{ .ReadingTime }} min read{{ with .GetTerms "tags" }} · {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}</div>
+  {{- with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  <div class="body">{{ .Content }}</div>
+  {{- $prev := .PrevInSection }}{{ $next := .NextInSection }}
+  {{- if or $prev $next }}
+  <div class="pager">{{ with $prev }}<a href="{{ .RelPermalink }}"><span>Older</span>{{ .Title }}</a>{{ else }}<span></span>{{ end }}{{ with $next }}<a class="next" href="{{ .RelPermalink }}"><span>Newer</span>{{ .Title }}</a>{{ end }}</div>
+  {{- end }}
+</article>
+{{ end }}

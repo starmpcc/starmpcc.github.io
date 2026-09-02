@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{- $pages := .Pages }}{{ if .IsSection }}{{ $pages = .RegularPages }}{{ end }}
+<div class="cvhead">{{ with .Description }}<p class="pubintro">{{ . }}</p>{{ else }}<span></span>{{ end }}{{ with .OutputFormats.Get "rss" }}<a class="pdf" href="{{ .RelPermalink }}">RSS →</a>{{ end }}</div>
+{{- if not $pages }}
+<p class="empty">No posts yet.</p>
+{{- else }}
+{{- range $pages.GroupByDate "2006" }}
+<div class="year"><h3>{{ .Key }}</h3><div>
+  <dl class="posts">
+  {{- range .Pages }}
+    <dt>{{ .Date.Format "2 Jan 2006" }}</dt>
+    <dd><a class="t" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.summary }}<span class="sum">{{ . }}</span>{{ end }}{{ with .Params.tags }}<span class="tags">{{ delimit . " · " }}</span>{{ end }}</dd>
+  {{- end }}
+  </dl>
+</div></div>
+{{- end }}
+{{- end }}
+{{ end }}

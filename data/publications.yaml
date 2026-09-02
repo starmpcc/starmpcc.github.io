@@ -1,0 +1,104 @@
+# Newest first. See README.md for the field reference.
+papers:
+  - title: "Enhancing LLMs' Clinical Reasoning with Real-World Data from a Nationwide Sepsis Registry"
+    authors: [Junu Kim, Chaeeun Shim, Sungjin Park, Su Yeon Lee, Gee Young Suh, Seong Jin Choi, Song Mi Moon, Kyoung-Ho Song, Eu Suk Kim, Hong Bin Kim, Sejoong Kim, Chami Im, Dong-Wan Kang, Yong Soo Kim, Hee-Joon Bae, Sung Yoon Lim*, Han-Gil Jeong*, Edward Choi*]
+    tail: 3
+    year: 2026
+    venue: MLHC 2026
+    short: MLHC 2026
+    extra: PMLR 340
+    links:
+      - {label: arXiv, url: "https://arxiv.org/abs/2505.02722"}
+      - {label: Code, url: "https://github.com/starmpcc/C-Reason"}
+    blurb: We propose enhancing the clinical reasoning capabilities of LLMs by leveraging real-world clinical data.
+    selected: true
+
+  - title: LayerNorm Induces Recency Bias in Transformer Decoders
+    authors: [Junu Kim, Xiao Liu, Zhenghao Lin, Lei Ji, Yeyun Gong, Edward Choi]
+    year: 2026
+    venue: Findings of ACL 2026
+    short: ACL 2026 Findings
+    links:
+      - {label: arXiv, url: "https://arxiv.org/abs/2509.21042"}
+      - {label: Code, url: "https://github.com/starmpcc/layernorm_recency_bias"}
+    blurb: We discover that LayerNorm induces recency bias in Transformer decoders.
+    selected: true
+
+  - title: Federated Learning for Heterogeneous Electronic Health Record Systems with Cost Effective Participant Selection
+    authors: [Jiyoun Kim, Junu Kim, Kyunghoon Hur, Edward Choi]
+    year: 2026
+    venue: Scientific Reports
+    links:
+      - {label: Paper, url: "https://www.nature.com/articles/s41598-026-38299-9"}
+
+  - title: "Towards Predicting Temporal Changes in a Patient's Chest X-ray Images based on Electronic Health Records"
+    authors: [Daeun Kyung, Junu Kim, Tackeun Kim, Edward Choi]
+    year: 2025
+    venue: CHIL 2025
+    extra: PMLR 287
+    links:
+      - {label: arXiv, url: "https://arxiv.org/abs/2409.07012"}
+
+  - title: General-Purpose Retrieval-Enhanced Medical Prediction Model Using Near-Infinite History
+    authors: [Junu Kim, Chaeeun Shim, Bosco Seong Kyu Yang, Chami Im, Sung Yoon Lim, Han-Gil Jeong, Edward Choi]
+    year: 2024
+    venue: MLHC 2024
+    short: MLHC 2024
+    extra: PMLR 252
+    links:
+      - {label: Paper, url: "https://proceedings.mlr.press/v252/kim24a.html"}
+      - {label: Code, url: "https://github.com/starmpcc/REMed"}
+    blurb: We propose REMed, the first retrieval-based model for medical prediction tasks, which reduces the need for domain experts in the development process.
+    selected: true
+
+  - title: Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes
+    authors: [Sunjun Kweon*, Junu Kim*, Jiyoun Kim, Sujeong Im, Eunbyeol Cho, Seongsu Bae, Jungwoo Oh, Gyubok Lee, Jong Hak Moon, Seng Chan You, Seungjin Baek, Chang Hoon Han, Yoon Bin Jung, Yohan Jo, Edward Choi]
+    year: 2024
+    venue: Findings of ACL 2024
+    short: ACL 2024 Findings
+    links:
+      - {label: Paper, url: "https://aclanthology.org/2024.findings-acl.305/"}
+      - {label: Code, url: "https://github.com/starmpcc/Asclepius"}
+      - {label: Hugging Face, url: "https://huggingface.co/starmpcc"}
+    blurb: We introduce the first publicly sharable clinical large language model, Asclepius.
+    selected: true
+    cofirst: true
+
+  - title: "GenHPF: General Healthcare Predictive Framework for Multi-task Multi-source Learning"
+    authors: [Kyunghoon Hur, Jungwoo Oh, Junu Kim, Jiyoun Kim, Min Jae Lee, Eunbyeol Cho, Seong-Eun Moon, Young-Hak Kim, Louis Atallah, Edward Choi]
+    year: 2023
+    venue: IEEE JBHI
+    links:
+      - {label: Paper, url: "https://ieeexplore.ieee.org/document/10298642"}
+      - {label: arXiv, url: "https://arxiv.org/abs/2207.09858"}
+
+projects:
+  - title: "EHRFL: Federated Learning Framework for Heterogeneous EHRs and Precision-guided Selection of Participating Clients"
+    authors: [Jiyoun Kim, Junu Kim, Kyunghoon Hur, Edward Choi]
+    venue: ML4H 2024 Findings
+    links:
+      - {label: arXiv, url: "https://arxiv.org/abs/2404.13318"}
+      - {label: Code, url: "https://github.com/ji-youn-kim/EHRFL"}
+
+  - title: "Toward General-purpose ICU Predictive Model: Without Task-specific Feature Selection and Infinite Observation Windows"
+    authors: [Junu Kim, Chaeeun Shim, Edward Choi, Han-Gil Jeong]
+    venue: ESICM LIVES 2023
+    extra: abstract
+    links:
+      - {label: Abstract, url: "https://icm-experimental.springeropen.com/articles/10.1186/s40635-023-00546-y"}
+
+  - title: "CAMEL: Clinically Adapted Model Enhanced from LLaMA"
+    authors: [Sunjun Kweon*, Junu Kim*, Seongsu Bae, Eunbyeol Cho, Sujeong Im, Jiyoun Kim, Gyubok Lee, JongHak Moon, JeongWoo Oh, Edward Choi]
+    venue: Project
+    extra: "2023"
+    links:
+      - {label: Blog, url: "https://starmpcc.github.io/CAMEL/"}
+      - {label: Code, url: "https://github.com/starmpcc/CAMEL"}
+
+  - title: Universal EHR Federated Learning Framework
+    authors: [Junu Kim, Kyunghoon Hur, Seongjun Yang, Edward Choi]
+    venue: ML4H 2022
+    extra: extended abstract
+    links:
+      - {label: arXiv, url: "https://arxiv.org/abs/2211.07300"}
+      - {label: Code, url: "https://github.com/starmpcc/UniFL"}

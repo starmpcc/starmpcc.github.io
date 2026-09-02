@@ -1,0 +1,6 @@
+{{- $a := .authors }}{{ $n := len $a }}{{ $tail := .tail | default 1 }}{{ $me := site.Params.author -}}
+{{- if gt $n 6 -}}
+{{- range $i, $x := first 3 $a }}{{ if $i }}, {{ end }}{{ if hasPrefix $x $me }}<b>{{ $x }}</b>{{ else }}{{ $x }}{{ end }}{{ end }}, <span class="fold"><button class="more" type="button">+{{ sub $n (add 3 $tail) }} more</button>, </span><span class="rest" hidden>{{ range after 3 (first (sub $n $tail) $a) }}{{ if hasPrefix . $me }}<b>{{ . }}</b>{{ else }}{{ . }}{{ end }}, {{ end }}</span>{{ range $i, $x := last $tail $a }}{{ if $i }}, {{ end }}{{ if hasPrefix $x $me }}<b>{{ $x }}</b>{{ else }}{{ $x }}{{ end }}{{ end -}}
+{{- else -}}
+{{- range $i, $x := $a }}{{ if $i }}, {{ end }}{{ if hasPrefix $x $me }}<b>{{ $x }}</b>{{ else }}{{ $x }}{{ end }}{{ end -}}
+{{- end -}}

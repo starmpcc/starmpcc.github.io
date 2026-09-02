@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body>
+<div class="wrap">
+{{ partial "header.html" . }}
+<main>
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "footer.html" . }}
+</div>
+<script>document.addEventListener('click',function(e){var m=e.target.closest('.more');if(m){var f=m.closest('.fold');f.nextElementSibling.hidden=false;f.remove();}});</script>
+</body>
+</html>

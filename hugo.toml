@@ -1,0 +1,81 @@
+baseURL = "https://starmpcc.github.io/"
+locale = "en"
+capitalizeListTitles = false
+title = "Junu Kim"
+timeZone = "Asia/Seoul"
+enableRobotsTXT = true
+disableKinds = ["taxonomy"]
+
+[taxonomies]
+  tag = "tags"
+
+[permalinks]
+  blog = "/blog/:year/:slug/"
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+  term = ["HTML"]
+
+[services.rss]
+  limit = 20
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [["\\[", "\\]"], ["$$", "$$"]]
+      inline = [["\\(", "\\)"], ["$", "$"]]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+
+[params]
+  author = "Junu Kim"
+  description = "Junu Kim is a postdoctoral researcher at KAIST working on reasoning in language models, long context modeling, and specialized large language models for clinical data."
+  photo = "img/profile.jpg"
+  cv = "files/cv.pdf"
+  jobTitle = "Postdoctoral Researcher"
+  affiliation = "KAIST"
+
+  [[params.links]]
+    label = "Email"
+    url = "mailto:kjune0322@kaist.ac.kr"
+  [[params.links]]
+    label = "Google Scholar"
+    url = "https://scholar.google.com/citations?user=RrxvS8gAAAAJ&hl=en"
+  [[params.links]]
+    label = "GitHub"
+    url = "https://github.com/starmpcc"
+  [[params.links]]
+    label = "Hugging Face"
+    url = "https://huggingface.co/starmpcc"
+  [[params.links]]
+    label = "X"
+    url = "https://x.com/junukim01"
+  [[params.links]]
+    label = "LinkedIn"
+    url = "https://www.linkedin.com/in/junu-kim-3023ab293/"
+  [[params.links]]
+    label = "CV (PDF)"
+    url = "/files/cv.pdf"
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 2
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 3
+  [[menus.main]]
+    name = "CV"
+    pageRef = "/cv"
+    weight = 4

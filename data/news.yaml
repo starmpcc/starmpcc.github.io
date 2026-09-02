@@ -1,0 +1,11 @@
+# Newest first. `text` is Markdown (links allowed).
+- date: Sep 2026
+  text: Started as a postdoctoral researcher at KAIST.
+- date: Aug 2026
+  text: Received my Ph.D. in Artificial Intelligence from KAIST.
+- date: Jul 2026
+  text: "[C-Reason](https://arxiv.org/abs/2505.02722) is accepted to MLHC 2026."
+- date: Apr 2026
+  text: "[LayerNorm Induces Recency Bias in Transformer Decoders](https://arxiv.org/abs/2509.21042) is accepted to ACL 2026 Findings."
+- date: Apr 2026
+  text: Started a research internship at the Institute of Foundation Models, Post-Training Team (K2-Horizon).

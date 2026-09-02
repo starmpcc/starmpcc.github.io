@@ -1,0 +1,5 @@
+<dl class="cv">
+{{- range hugo.Data.cv.education }}{{ $e := . }}
+  <dt>{{ $e.period }}</dt><dd><b>{{ $e.degree }}</b>, {{ if $e.url }}<a href="{{ $e.url }}">{{ $e.org }}</a>{{ else }}{{ $e.org }}{{ end }}{{ with $e.details }}<span class="sub">{{ . | markdownify }}</span>{{ end }}</dd>
+{{- end }}
+</dl>

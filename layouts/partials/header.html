@@ -1,0 +1,4 @@
+<header class="site-header">
+  <h1><a href="{{ "/" | relURL }}">{{ site.Title }}</a></h1>
+  <nav>{{ range site.Menus.main }}<a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} class="on"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
+</header>

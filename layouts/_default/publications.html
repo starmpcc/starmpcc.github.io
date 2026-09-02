@@ -1,0 +1,18 @@
+{{ define "main" }}
+<p class="pubintro">* equal contribution or co-corresponding authorship.</p>
+{{- $papers := hugo.Data.publications.papers }}
+{{- $years := slice }}{{ range $papers }}{{ $years = $years | append .year }}{{ end }}
+{{- range uniq $years }}{{ $y := . }}
+<div class="year"><h3>{{ $y }}</h3><div>
+{{- range where $papers "year" $y }}
+  {{ partial "pub.html" . }}
+{{- end }}
+</div></div>
+{{- end }}
+<section class="block">
+  <h2>Projects &amp; abstracts</h2>
+  {{- range hugo.Data.publications.projects }}
+  {{ partial "pub.html" . }}
+  {{- end }}
+</section>
+{{ end }}

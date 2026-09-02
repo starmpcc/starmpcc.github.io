@@ -1,0 +1,53 @@
+# `details` is Markdown (links allowed).
+experience:
+  - period: Sep 2026 – present
+    role: Postdoctoral Researcher
+    org: KAIST
+    url: https://gsai.kaist.ac.kr/
+    details: "Advisor: [Edward Choi](https://mp2893.com/)"
+  - period: Apr – Aug 2026
+    role: Research Intern
+    org: Institute of Foundation Models
+    url: https://ifm.mbzuai.ac.ae/
+    details: "Post-Training Team · Project: K2-Horizon · Manager: Haonan Li, Rupesh Srivastava"
+  - period: Jun – Dec 2025
+    role: Research Intern
+    org: Microsoft Research Asia
+    url: https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/
+    details: "Artificial Intelligence & Reasoning Team · Project: LayerNorm Induces Recency Bias in Transformer Decoders · Mentor: Xiao Liu"
+
+education:
+  - period: 2022 – Aug 2026
+    degree: Ph.D. in Artificial Intelligence
+    org: Kim Jaechul Graduate School of AI, KAIST
+    details: "Advisor: [Edward Choi](https://mp2893.com/)"
+  - period: 2018 – 2022
+    degree: B.S. in Computer Science
+    org: School of Computing, KAIST
+
+talks:
+  - name: Korean Digital Convergent Neurosurgery Research Society (KDCNRS) Symposium
+  - name: Seoul AI Hub AI+Healthcare Tutorial Session
+    links:
+      - {label: Link, url: "https://docs.google.com/forms/d/e/1FAIpQLScKlC6rNAeKpxnvufKg6HGzO685fTGd5IdBFs5JHuGl9eB5DQ/viewform"}
+  - name: KAIA 2024 Spring Tutorial
+    links:
+      - {label: GitHub, url: "https://github.com/starmpcc/KAIA-LLM-FT-2024"}
+  - name: KOSMI 2024 Winter School - Make your own LLM
+    links:
+      - {label: GitHub, url: "https://github.com/starmpcc/KOSMI2024-Asclepius"}
+  - name: "KoSAIM 2023 Summer School Hands-on Session: Transformer"
+    links:
+      - {label: GitHub, url: "https://github.com/starmpcc/KoSAIM2023-Transformer"}
+  - name: KoSAIM RGEMM (생성모델연구회) Seminar
+    links:
+      - {label: Link, url: "https://www.facebook.com/share/p/1TfrK2etFF/"}
+
+service:
+  - label: Conference Reviewer
+    text: ICLR, ARR, CoLM, CHIL, ML4H, MLHC
+
+honors:
+  - period: 2018 – 2022
+    title: Presidential Science Scholarship
+    description: Prestigious scholarship awarded by the Korean government to students in science and engineering fields

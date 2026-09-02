@@ -1,0 +1,36 @@
+{{ define "main" }}
+<div class="intro">
+  <div>
+    <div class="content">{{ .Content }}</div>
+    <div class="links">{{ range $i, $l := site.Params.links }}{{ if $i }}<span>·</span>{{ end }}<a href="{{ $l.url }}">{{ $l.label }}</a>{{ end }}</div>
+  </div>
+  <img src="{{ site.Params.photo | relURL }}" alt="{{ site.Params.author }}" width="104" height="104">
+</div>
+
+<section class="block">
+  <h2>News</h2>
+  <dl class="news">
+  {{- range hugo.Data.news }}
+    <dt>{{ .date }}</dt><dd>{{ .text | markdownify }}</dd>
+  {{- end }}
+  </dl>
+</section>
+
+<section class="block">
+  <h2>Selected papers <small><a href="{{ "/publications/" | relURL }}">all publications →</a></small></h2>
+  <dl class="plist">
+  {{- range where hugo.Data.publications.papers "selected" true }}
+    <dt>{{ .short | default .venue }}{{ if .cofirst }}<small>co-first author</small>{{ end }}</dt>
+    <dd><a class="t" href="{{ (index .links 0).url }}">{{ .title }}</a><span class="sub">{{ .blurb }}<span class="out">{{ range .links }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</span></span></dd>
+  {{- end }}
+  </dl>
+</section>
+
+<section class="block">
+  <h2>Experience &amp; Education</h2>
+  <h3 class="grp">Experience</h3>
+  {{ partial "experience.html" . }}
+  <h3 class="grp">Education</h3>
+  {{ partial "education.html" . }}
+</section>
+{{ end }}

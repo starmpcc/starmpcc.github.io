@@ -1,0 +1,25 @@
+{{ define "main" }}
+<div class="cvhead"><p class="pubintro">Curriculum vitae. Last updated {{ .Date.Format "January 2006" }}.</p><a class="pdf" href="{{ site.Params.cv | relURL }}">Download PDF →</a></div>
+<section class="block"><h2>Professional Experience</h2>{{ partial "experience.html" . }}</section>
+<section class="block"><h2>Education</h2>{{ partial "education.html" . }}</section>
+<section class="block">
+  <h2>Publications <small>* equal contribution or co-corresponding authorship</small></h2>
+  <ol class="cvpubs">{{ range hugo.Data.publications.papers }}<li>{{ partial "pub.html" . }}</li>{{ end }}</ol>
+</section>
+<section class="block">
+  <h2>Projects &amp; Abstracts</h2>
+  <ol class="cvpubs">{{ range hugo.Data.publications.projects }}<li>{{ partial "pub.html" . }}</li>{{ end }}</ol>
+</section>
+<section class="block">
+  <h2>Talks &amp; Tutorials</h2>
+  <ul class="talks">{{ range hugo.Data.cv.talks }}<li>{{ .name }}{{ with .links }} <span class="out">{{ range . }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</span>{{ end }}</li>{{ end }}</ul>
+</section>
+<section class="block">
+  <h2>Academic Service</h2>
+  {{ range hugo.Data.cv.service }}<p class="line"><b>{{ .label }}</b> · {{ .text }}</p>{{ end }}
+</section>
+<section class="block">
+  <h2>Honors</h2>
+  <dl class="cv">{{ range hugo.Data.cv.honors }}<dt>{{ .period }}</dt><dd><b>{{ .title }}</b>{{ with .description }}<span class="sub">{{ . }}</span>{{ end }}</dd>{{ end }}</dl>
+</section>
+{{ end }}
